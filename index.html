@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+    <link rel="stylesheet" href="style.css">
+    <script src="mascara.js" defer></script>
+</head>
+<body>
+    <section class="grid">
+        <form action="msg.html">
+            <label for="">Nome</label>
+            <input type="text" name="" id="nome_campo">
+            <label for="">Endereço</label>
+            <input type="text" name="" id="end_campo">
+            <label for="cep_campo">cep</label>
+            <input type="text" name="cep" id="cep_campo" oninput="func_cep()" maxlength="10">
+            <label for="">cpf</label>
+            <input type="text" name="" id="cpf_campo" oninput="func_cpf()" maxlength="14">
+            <label for="">Telefone</label>
+            <input type="text" name="" id="tel_campo" oninput="func_tel()" maxlength="16">
+            <label for="">cnpj</label>
+            <input type="text" name="" id="cnpj_campo" oninput="func_cnpj()" maxlength="18">
+            <label for="">código</label>
+            <input type="text" name="" id="cod_campo" oninput="func_cod()" maxlength="20">
+            <input type="submit">
+        </form>
+    </section>
+    
+</body>
+</html>
